@@ -1,0 +1,12 @@
+You have created a GitHub repository and want to share it with your friend Bob by
+sending him the repository link. When Bob clicks the link in his web browser, some
+communication happens over the internet. Explain step by step what happens using the
+concepts of client and server. In your explanation, make sure to mention:
+• Which device acts as the client
+- Bob’s device
+• Which device acts as the server
+- GitHub’s server
+• How Bob’s browser requests the repository content
+- Bob’s browser sends the request from Bob's device to an internet device, for example, a router, and then it goes to a satellite, from there to GitHub's Wi-Fi device, then to GitHub's server.
+• How the server responds and sends the content back to Bob
+- GitHub’s server received the request, prepared the response, and then sent it to the Wi-Fi router, then to the satellite, then to Bob's Wi-Fi device, and then to Bob's device.
